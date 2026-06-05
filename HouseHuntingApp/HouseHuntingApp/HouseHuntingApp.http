@@ -1,0 +1,6 @@
+@HouseHuntingApp_HostAddress = http://localhost:5073
+
+GET {{HouseHuntingApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
