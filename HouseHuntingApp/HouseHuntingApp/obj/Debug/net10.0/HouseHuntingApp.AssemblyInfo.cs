@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HouseHuntingApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5c5df6ed89246222b801be181aeaa526e99f8fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("HouseHuntingApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HouseHuntingApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

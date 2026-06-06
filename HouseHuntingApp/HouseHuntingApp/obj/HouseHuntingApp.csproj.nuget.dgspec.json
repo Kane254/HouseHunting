@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\HouseHuntingApp.csproj": {}
+    "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\HouseHuntingApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\HouseHuntingApp.csproj": {
+    "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\HouseHuntingApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\HouseHuntingApp.csproj",
+        "projectUniqueName": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\HouseHuntingApp.csproj",
         "projectName": "HouseHuntingApp",
-        "projectPath": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\HouseHuntingApp.csproj",
+        "projectPath": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\HouseHuntingApp.csproj",
         "packagesPath": "C:\\Users\\ADMIN\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\obj\\",
+        "outputPath": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\HouseHunting\\HouseHunting\\HouseHuntingApp\\HouseHuntingApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ADMIN\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -47,6 +47,10 @@
           "targetAlias": "net10.0",
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[10.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
               "target": "Package",
               "version": "[10.0.8, )"
             }
