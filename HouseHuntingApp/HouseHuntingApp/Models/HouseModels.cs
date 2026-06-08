@@ -6,7 +6,7 @@ namespace HouseHuntingApp.Models
     public class User
     {
         [Key]
-        public int Id { get; sender; set; }
+        public int Id { get; set; }
         
         [Required, MaxLength(100)]
         public string Name { get; set; } = string.Empty;
